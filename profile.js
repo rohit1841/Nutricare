@@ -1,4 +1,4 @@
-let name=document.getElementById('username').innerHTML='Rohitsarate'
+let name=document.getElementById('username').innerHTML='username'
 let mobile=document.getElementById("mob").innerHTML=999999999
 let email=document.getElementById('email').innerHTML='user@gamil.com'
 

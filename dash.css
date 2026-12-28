@@ -47,6 +47,10 @@ body{
    
     
 }
+.index:hover{
+       transform: translateY(-4px);
+       transition: 0.2s;
+}
 
 #nutri-name{
     position: relative;
