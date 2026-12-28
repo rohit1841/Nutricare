@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 body{
     font-family:"poppins",sans-serif;
@@ -219,3 +220,226 @@ header p {
         gap: 8px;
     }
 }
+=======
+
+body{
+    font-family:"poppins",sans-serif;
+    background-color: rgb(253, 245, 237);
+     overflow-x: hidden;
+    
+}
+.logo img{
+    height: 100px;
+    width: 100px;
+    position:relative;
+    left:40px;
+    top:10px;
+    background-color: transparent;
+
+}
+.logo{
+    background-color: transparent;
+}
+
+#nutri-name{
+    position: relative;
+    left:30px;
+    background-color: transparent;
+    color:#facfc0;
+}
+.link{
+    text-decoration: none;
+}
+
+.menu-bar{
+    width: 250px;
+    height: 100%;
+    position: fixed;
+    overflow-y: auto;
+    top:0;
+    left:0;
+    overflow: hidden;
+    background-color: #2D493B ;
+    border:none;
+    box-shadow:0px 15px 10px 0px rgb(0, 0, 0) ;
+}
+.menu-btn{
+    position: relative;
+    left:10px;
+    background-color: transparent;
+    justify-content: center;
+    align-items: center;
+
+
+}
+.btn-section{
+    justify-content: center;
+    align-items: center;
+    background-color: transparent;
+    margin:5px 10px 5px 30px;
+    width: 80%;
+    padding:1px;
+    position:relative;
+    left:-20px;
+    border-radius:10px;
+    color:#F3EADB;
+    text-decoration:none;
+
+    
+}
+
+.btn-section:hover{
+    background-color:#5b7869 ;
+}
+
+.btn{
+    position:relative;
+    left:10px;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    
+
+}
+
+.main-container{
+    left:23%;
+    top:10%;
+}
+
+.input-container{
+   height:300px;
+   border:1px solid #d1d0d0;
+   box-shadow:2px 2px 5px rgb(209, 209, 209);
+   width:800px;
+   background-color: white;
+   border-radius:15px;
+}
+.input-group input,
+.input-group select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #fae1b3;
+    border-radius: 8px;
+    color:#555;
+    box-sizing: border-box;
+}
+
+#meal-btn{
+    padding:10px;
+    transform: translate(10px,25px);
+    border:1px solid rgb(255, 203, 107);
+    background-color:rgb(255, 249, 170);
+    color:orange;
+    border-radius: 5px;
+    width:300px;
+
+}
+#meal-btn:hover{
+    background-color:rgb(249, 241, 137);
+    color:orange;
+}
+.form-row {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+
+    margin:50px
+}
+
+
+.container{
+    transform: translateX(150px);
+    padding:1px;
+    width:800px;
+}
+
+
+header {
+    margin-bottom: 30px;
+}
+
+header h2 {
+    color: #315E3C;
+    margin-bottom: 25px;
+}
+
+header h1 {
+    color: #315E3C;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #777;
+}
+
+.week-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    color: #315E3C;
+}
+
+.meal-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.day-card {
+    background: white;
+    padding: 22px;
+    border-radius: 12px;
+    border: 1px solid #e5e5e5;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+}
+
+.day-card h3 {
+    color: #315E3C;
+    margin-bottom: 18px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #e8efe6;
+}
+
+.day-card p {
+    color: #555;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.day-card b {
+    color: #F39A45;
+}
+
+.day-card:hover {
+    transform: translateY(-4px);
+    transition: 0.3s;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* Responsive design */
+
+@media (max-width: 850px) {
+    .meal-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    body {
+        padding: 15px;
+    }
+
+    .meal-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .week-info {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 8px;
+    }
+}
+>>>>>>> 119986c1ef29953cc3e8f848a9ee5107a5647d78
