@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>NutriCare – Smart Nutrition Dashboard</title>
+    <meta
+      name="claude:search"
+      content="NutriCare is a glassmorphism dashboard for an AI-powered nutrition platform. Users enter body info, diseases and allergies, then view a personalized meal plan, daily meal timetable, an AI meal generator, a disease and allergy food guide and a nutritional deficiency tracker. Fresh food-inspired palette of avocado green, tangerine, coral, berry, lemon and mint over deep forest green with frosted glass cards." />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+      <link rel="stylesheet" href="style.css">
+   
+      
+  </head>
+  <body>
+    <div class="blob b1"></div>
+    <div class="blob b2"></div>
+    <div class="blob b3"></div>
+    <div class="app">
+      <aside class="glass">
+        <div class="logo"><i>🌿</i>NutriCare</div>
+        <nav>
+          <button class="on" data-v="dash">Dashboard</button>
+          <button data-v="plans">All Meal Plans</button>
+          <button data-v="guide">Disease Specific Food</button>
+          <button data-v="track">Deficiency Tracker Log</button>
+        </nav>
+        <div class="sp"></div>
+        <nav><button id="out">↩ Log Out</button></nav>
+      </aside>
+      <main>
+        <header class="glass">
+          <div>
+            <h1 id="hi">Welcome back, Aarav 👋</h1>
+            <div class="sub">
+              Your personalized nutrition overview for today
+            </div>
+          </div>
+          <div class="prof">
+            <div style="text-align: right">
+              <b style="font-size: 0.92rem">Aarav Sharma</b>
+              <div class="sub">Premium member</div>
+            </div>
+            <div class="av">AS</div>
+          </div>
+        </header>
+
+        <section class="view on" id="dash">
+          <div class="grid g4">
+            <div class="glass card stat"><span>Weight</span><b>68 kg</b></div>
+            <div class="glass card stat"><span>Height</span><b>172 cm</b></div>
+            <div class="glass card stat"><span>BMI</span><b>23.0</b></div>
+            <div class="glass card stat">
+              <span>Daily Target</span><b>2,100 kcal</b>
+            </div>
+          </div>
+          <div class="grid g2">
+            <div class="glass card">
+              <h2>Your Profile</h2>
+              <div class="sub">Body type</div>
+              <span class="tag">Mesomorph</span>
+              <div class="sub" style="margin-top: 8px">Health conditions</div>
+              <span class="tag c">Type 2 Diabetes</span
+              ><span class="tag c">Mild Anemia</span>
+              <div class="sub" style="margin-top: 8px">Allergies</div>
+              <span class="tag c">Peanuts</span
+              ><span class="tag c">Shellfish</span>
+            </div>
+            <div class="glass card">
+              <h2>Today's Calories</h2>
+              <div class="row">
+                <span>1,240 eaten</span><span>860 left</span>
+              </div>
+              <div class="bar">
+                <div
+                  style="
+                    width: 59%;
+                    background: linear-gradient(90deg, #ff7f50, #ffa94d);
+                  "
+                ></div>
+              </div>
+              <div class="row"><span>Protein</span><span>62 / 95 g</span></div>
+              <div class="bar">
+                <div
+                  style="
+                    width: 65%;
+                    background: linear-gradient(90deg, #e8577a, #ff7f50);
+                  "
+                ></div>
+              </div>
+              <div class="row"><span>Carbs</span><span>130 / 230 g</span></div>
+              <div class="bar">
+                <div
+                  style="
+                    width: 56%;
+                    background: linear-gradient(90deg, #f7d654, #ffa94d);
+                  "
+                ></div>
+              </div>
+              <div class="row"><span>Fiber</span><span>18 / 30 g</span></div>
+              <div class="bar" style="margin-bottom: 0">
+                <div
+                  style="
+                    width: 60%;
+                    background: linear-gradient(90deg, #6fe0b5, #a8d26b);
+                  "
+                ></div>
+              </div>
+            </div>
+          </div>
+          <div class="glass card">
+            <h2>Meal Plan Overview · Daily Timetable</h2>
+            <div class="meal">
+              <div class="time">8:00 AM</div>
+              <div>
+                <p>Vegetable oats upma with flaxseed</p>
+                <small>320 kcal · low GI</small>
+              </div>
+            </div>
+            <div class="meal">
+              <div class="time">11:00 AM</div>
+              <div>
+                <p>Guava &amp; roasted chana</p>
+                <small>150 kcal · iron boost</small>
+              </div>
+            </div>
+            <div class="meal">
+              <div class="time">1:30 PM</div>
+              <div>
+                <p>Brown rice, dal, palak sabzi, curd</p>
+                <small>520 kcal · balanced</small>
+              </div>
+            </div>
+            <div class="meal">
+              <div class="time">5:00 PM</div>
+              <div>
+                <p>Sprout salad with lemon</p>
+                <small>180 kcal · vitamin C</small>
+              </div>
+            </div>
+            <div class="meal">
+              <div class="time">8:00 PM</div>
+              <div>
+                <p>Grilled paneer, millet roti, sautéed greens</p>
+                <small>480 kcal · peanut-free</small>
+              </div>
+            </div>
+          </div>
+          <div class="glass card">
+            <h2>✨ AI Meal Generator</h2>
+            <div class="form">
+              <div>
+                <label>Meal</label
+                ><select id="mt">
+                  <option>Breakfast</option>
+                  <option>Lunch</option>
+                  <option>Dinner</option>
+                  <option>Snack</option>
+                </select>
+              </div>
+              <div>
+                <label>Goal</label
+                ><select id="gl">
+                  <option>Balanced</option>
+                  <option>Low sugar</option>
+                  <option>High iron</option>
+                  <option>High protein</option>
+                </select>
+              </div>
+              <div>
+                <label>Avoid allergen</label
+                ><select id="al">
+                  <option>None</option>
+                  <option>Peanuts</option>
+                  <option>Dairy</option>
+                  <option>Gluten</option>
+                  <option>Shellfish</option>
+                </select>
+              </div>
+            </div>
+            <button class="btn" id="gen">Generate Meal</button>
+            <div
+              id="res"
+              class="sub"
+              style="margin-top: 14px; font-size: 0.95rem; color: var(--text)"
+            >
+              Choose your options and tap generate.
+            </div>
+          </div>
+        </section>
+
+        <section class="view" id="plans">
+          <div class="glass card">
+            <h2>Set up your personalized plan</h2>
+            <div class="form">
+              <div>
+                <label>Weight (kg)</label><input type="number" value="68" />
+              </div>
+              <div>
+                <label>Height (cm)</label><input type="number" value="172" />
+              </div>
+              <div>
+                <label>Gender</label
+                ><select>
+                  <option>Male</option>
+                  <option>Female</option>
+                  <option>Other</option>
+                </select>
+              </div>
+              <div>
+                <label>Body type</label
+                ><select>
+                  <option>Ectomorph</option>
+                  <option selected>Mesomorph</option>
+                  <option>Endomorph</option>
+                </select>
+              </div>
+              <div>
+                <label>Diseases</label><input value="Type 2 Diabetes" />
+              </div>
+              <div>
+                <label>Allergies</label><input value="Peanuts, Shellfish" />
+              </div>
+            </div>
+            <button class="btn">Analyze &amp; Generate Plan</button>
+          </div>
+          <div class="grid g2">
+            <div class="glass card">
+              <h2>Weight Balance Plan</h2>
+              <p class="sub">2,100 kcal · 4 meals · low GI · 7 days</p>
+              <span class="tag c">Active</span>
+            </div>
+            <div class="glass card">
+              <h2>Iron Recovery Plan</h2>
+              <p class="sub">1,950 kcal · leafy greens, legumes · 14 days</p>
+              <button class="btn ghost" style="margin-top: 10px">
+                Activate
+              </button>
+            </div>
+            <div class="glass card">
+              <h2>Heart Friendly Plan</h2>
+              <p class="sub">1,900 kcal · low sodium, omega-3 · 14 days</p>
+              <button class="btn ghost" style="margin-top: 10px">
+                Activate
+              </button>
+            </div>
+            <div class="glass card">
+              <h2>Muscle Gain Plan</h2>
+              <p class="sub">2,600 kcal · high protein · 30 days</p>
+              <button class="btn ghost" style="margin-top: 10px">
+                Activate
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <section class="view" id="guide">
+          <div class="glass card">
+            <h2>Disease &amp; Allergy Food Guide</h2>
+            <div class="form">
+              <div>
+                <label>Select condition</label
+                ><select id="cd">
+                  <option value="d">Type 2 Diabetes</option>
+                  <option value="a">Anemia</option>
+                  <option value="h">Hypertension</option>
+                  <option value="n">Peanut allergy</option>
+                </select>
+              </div>
+            </div>
+            <div class="grid g2">
+              <div>
+                <div class="sub" style="margin-bottom: 6px">✅ Eat more</div>
+                <div id="eat"></div>
+              </div>
+              <div>
+                <div class="sub" style="margin-bottom: 6px">🚫 Avoid</div>
+                <div id="avoid"></div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="view" id="track">
+          <div class="glass card">
+            <h2>Nutritional Deficiency Tracker</h2>
+            <div class="scroll">
+              <table>
+                <tr>
+                  <th>Nutrient</th>
+                  <th>Level</th>
+                  <th>Status</th>
+                  <th>Suggestion</th>
+                </tr>
+                <tr>
+                  <td>Iron</td>
+                  <td>62%</td>
+                  <td class="warn">Low</td>
+                  <td>Spinach, jaggery, lentils</td>
+                </tr>
+                <tr>
+                  <td>Vitamin B12</td>
+                  <td>48%</td>
+                  <td class="warn">Low</td>
+                  <td>Curd, eggs, fortified foods</td>
+                </tr>
+                <tr>
+                  <td>Vitamin D</td>
+                  <td>71%</td>
+                  <td class="warn">Borderline</td>
+                  <td>Morning sun, mushrooms</td>
+                </tr>
+                <tr>
+                  <td>Calcium</td>
+                  <td>92%</td>
+                  <td class="ok">Good</td>
+                  <td>Maintain current intake</td>
+                </tr>
+                <tr>
+                  <td>Fiber</td>
+                  <td>60%</td>
+                  <td class="warn">Low</td>
+                  <td>Oats, millets, fruits</td>
+                </tr>
+              </table>
+            </div>
+          </div>
+          <div class="glass card">
+            <h2>Weekly Log</h2>
+            <div class="row"><span>Iron</span><span>62%</span></div>
+            <div class="bar">
+              <div
+                style="
+                  width: 62%;
+                  background: linear-gradient(90deg, #e8577a, #ff7f50);
+                "
+              ></div>
+            </div>
+            <div class="row"><span>Vitamin B12</span><span>48%</span></div>
+            <div class="bar">
+              <div
+                style="
+                  width: 48%;
+                  background: linear-gradient(90deg, #ff7f50, #ffa94d);
+                "
+              ></div>
+            </div>
+            <div class="row"><span>Vitamin D</span><span>71%</span></div>
+            <div class="bar" style="margin-bottom: 0">
+              <div
+                style="
+                  width: 71%;
+                  background: linear-gradient(90deg, #f7d654, #a8d26b);
+                "
+              ></div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+   
+    
+  </body>
+</html>
