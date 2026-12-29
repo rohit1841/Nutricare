@@ -94,7 +94,17 @@ body{
     border-radius:15px;
     background-color:white;
    border:1px solid #d1d0d0;
-   display:flex;
+   
+}
+
+.food-take{
+      border:1px solid rgb(192, 191, 191);
+    box-shadow:2px 2px 5px rgb(224, 224, 224);
+    padding:50px;
+    width:300px;
+    height:320px;
+    border-radius:15px;
+    transform:translate(410px,-415px)
 }
 
 .food-avoid{
@@ -102,7 +112,37 @@ body{
     box-shadow:2px 2px 5px rgb(224, 224, 224);
     padding:50px;
     width:300px;
-    height:500px;
+    height:320px;
     border-radius:15px;
+    transform:translateY(7px)
 
+}
+
+
+
+.input-container{
+   height:300px;
+   border:1px solid #d1d0d0;
+   box-shadow:2px 2px 5px rgb(209, 209, 209);
+   width:800px;
+   background-color: white;
+   border-radius:15px;
+      display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+
+}
+.input-group input {
+    width: 100%;
+    padding: 22px;
+    border: 1px solid #fae1b3;
+    border-radius: 8px;
+    color:#555;
+    box-sizing: border-box;
+}
+
+.rows{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;  
 }
