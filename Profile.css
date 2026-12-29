@@ -12,6 +12,19 @@ body{
     background-color: transparent;
     color:#facfc0;
 }
+.logo img{
+    height: 100px;
+    width: 100px;
+    position:relative;
+    left:40px;
+    top:10px;
+    background-color: transparent;
+
+}
+
+.logo{
+    background-color: transparent;
+}
 
 .menu-bar{
     width: 250px;
