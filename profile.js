@@ -1,6 +1,6 @@
 let name=document.getElementById('username').innerHTML='username'
 let mobile=document.getElementById("mob").innerHTML=999999999
-let email=document.getElementById('email').innerHTML='user@gamil.com'
+let email=document.getElementById('email').innerHTML='user@gmail.com'
 
 let age=document.getElementById('age')
 age.append('19')
