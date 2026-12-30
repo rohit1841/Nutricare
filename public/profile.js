@@ -13,3 +13,4 @@ height.append('180 cm')
 
 let weight=document.getElementById('weight')
 weight.append('68 kg')
+

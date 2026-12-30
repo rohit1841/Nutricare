@@ -23,7 +23,7 @@ body {
 }
 
 .page-heading h1 {
-    color: #315E3C;
+    color: orange;
     font-size: 28px;
     margin-bottom: 8px;
 }
@@ -34,7 +34,7 @@ body {
 }
 
 .profile-card {
-    background: rgb(248, 247, 238);
+    background: white;
     padding: 30px;
     border-radius: 15px;
     box-shadow: 0 4px 10px gray}
@@ -109,7 +109,7 @@ hr {
 .input-group input {
     width: 100%;
     padding: 13px;
-    border: 1px solid #ddd;
+    border: 1px solid orange;
     border-radius: 8px;
     outline: none;
     font-size: 14px;
@@ -134,9 +134,11 @@ hr {
 }
 
 .save-btn {
-    background: #315E3C;
-    color: white;
-    border: none;
+  padding:10px;
+    border:1px solid rgb(255, 203, 107);
+    background-color:rgb(255, 249, 170);
+    color:orange;
+    border-radius: 8px;
 }
 
 .cancel-btn {
@@ -146,7 +148,7 @@ hr {
 }
 
 .save-btn:hover {
-    background: #24492E;
+    background: rgb(247, 239, 134);
 }
 
 @media(max-width: 600px) {
