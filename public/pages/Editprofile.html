@@ -52,28 +52,28 @@
 
                 <div class="input-group">
                     <label>Last Name</label>
-                    <input type="text"  placeholder="Last Name" required>
+                    <input type="text"  placeholder="Last Name" required id="last-name">
                 </div>
 
             </div>
 
             <div class="input-group">
                 <label>Mobile Number</label>
-                <input type="tel" pattern="[0-9]{10}" maxlength="10" required placeholder="Mobile">
+                <input type="tel" pattern="[0-9]{10}" maxlength="10" required placeholder="Mobile" id="mob">
             </div>
 
             <div class="input-group">
                 <label>Email Address</label>
-                <input type="email"  placeholder="E-mail">
+                <input type="email"  placeholder="E-mail" id="email" required>
             </div>
 
             <div class="buttons">
-                <button type="submit" class="save-btn">
+                <button type="submit" class="save-btn" onclick="edit()">
                     <i class="fa-solid fa-check"></i>
                     Save Changes
                 </button>
 
-            <button type="reset" class="cancel-btn">
+            <button type="reset" class="cancel-btn" >
                     Cancel
                 </button></a>
             </div>
@@ -85,6 +85,6 @@
 </div>
 
 
-
+<script src="../EditProfile.js"></script>
 </body>
 </html>
