@@ -78,7 +78,10 @@ body{
     
 
 }
-
+.container{
+    position: relative;
+    left:150px;
+}
 .main-container{
     left:23%;
     top:10%;

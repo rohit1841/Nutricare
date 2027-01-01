@@ -27,27 +27,14 @@
  
         </div>
     </div>
-  
-
-    <div class="container">
-
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Weekly Meal Planner - NutriCare</title>
-    <link rel="stylesheet" href="weekly-meal.css">
-</head>
-<body>
 
     <div class="container">
         <div class="input-container">
             <div class="form-row">
         
                 <div class="input-group">
-               <label class="label-name">Food Preference</label>
-                <select>
+               <label class="label-name"  >Food Preference</label>
+                <select id="Preference">
                   <option>Vegetarian</option>
                   <option>Non-vegetarian</option>
                   <option>Vegan</option>
@@ -56,14 +43,14 @@
 
                 <div class="input-group">
                  <label class="label-name">Health Conditions</label>
-                <input type="text" placeholder="Health Conditon e.g. diabetes"/>
+                <input type="text" placeholder="Health Conditon e.g. diabetes" id="disease"/>
                 </div>
             </div>
 
             <div class="form-row">
                 <div class="input-group">
                 <label class="label-name">Goal</label>
-                <select>
+                <select id="goals">
                   <option>Lose Weight</option>
                   <option>Maintain Weight</option>
                   <option>Gain Weight</option>
@@ -71,7 +58,7 @@
                 </select>
               </div>
               <div class="input-group">
-                <button id="meal-btn"> Generate Meal</button>
+                <button id="meal-btn" type="submit" onclick="meal()"> Generate Meal</button>
               </div>
 
               </div>
@@ -149,5 +136,6 @@
 
             
     </div>
+    <script src="../meal.js"></script>
 </body>
 </html>

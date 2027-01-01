@@ -34,7 +34,12 @@ function signup(){
             throw new Error("Password do not match !")
 
         }
+
+        alert("Sign up successful")
+
     }
+
+
     catch(error){
         alert(error.message);
     }

@@ -27,12 +27,12 @@
         <div class="form-row">
           <div class="input-group">
             <label  class="label-name">Name</label>
-            <input type="text" placeholder="Enter name" />
+            <input type="text" placeholder="Enter name" id="name" />
           </div>
 
           <div class="input-group">
             <label class="label-name">Age</label>
-            <input type="number" placeholder="Enter age" />
+            <input type="number" placeholder="Enter age" min="1" id="age"/>
           </div>
         </div>
 
@@ -42,19 +42,19 @@
         
           <div class="input-group">
             <label class="label-name">Weight</label>
-            <input type="number" placeholder="Enter weight" />
+            <input type="number" placeholder="Enter weight" id="weight" />
           </div>
 
           <div class="input-group">
             <label class="label-name">Height</label>
-            <input type="number" placeholder="Enter height" />
+            <input type="number" placeholder="Enter height" id="height"/>
           </div>
         </div>
 
         <div class="form-row">
           <div class="input-group">
             <label class="label-name">Gender</label>
-            <select>
+            <select id="gender">
               <option>Select Gender</option>
               <option>Male</option>
               <option>Female</option>
@@ -62,7 +62,7 @@
           </div>
 
           <div class="input-group">
-            <label class="label-name">Goal</label>
+            <label class="label-name" id="goal">Goal</label>
             <select>    
               <option>Select Goal</option>
               <option>Weight Loss</option>
@@ -113,7 +113,7 @@
          
                 <label><input type="checkbox"> None</label>
 
-                <button id="submit">Submit</button>
+                <button type="submit"   id="submit" onclick="reg()">Submit</button>
             </div>
          </div>
    </div>
@@ -123,5 +123,7 @@
 
       
     </div>
+
+    <script src="../registration.js"></script>
   </body>
 </html>
