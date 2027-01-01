@@ -10,6 +10,11 @@ try{
     if(!preference||!disease||!goals){
         throw new Error("Please fill all field !")
     }
+
+    if (!/^[a-zA-Z ]+$/.test(disease)) {
+            throw new Error("Enter a valid condition!");
+        }
+
     alert("Successful")
 }
 
