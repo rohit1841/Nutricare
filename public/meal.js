@@ -11,8 +11,11 @@ try{
         throw new Error("Please fill all field !")
     }
 
-    if (!/^[a-zA-Z ]+$/.test(disease)) {
+    if (!/^[a-zA-Z ]+$/.test()) {
             throw new Error("Enter a valid condition!");
+        }
+        if(!isNaN(disease)){
+            throw new Error("Do not enter number")
         }
 
     alert(" Data filled Successful")
