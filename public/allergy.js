@@ -19,7 +19,7 @@ function mealss(){
                 throw new Error("Please select the following allergy ")
             }
 
-            alert("successful")
+            alert("Allergy Entered successful")
         }
 
         catch(error){
