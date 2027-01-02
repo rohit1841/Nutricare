@@ -7,7 +7,7 @@ function reg(){
     let goal=document.getElementById("goal").value;
 
     try{
-        if(!name||!age||!weight||!height||!gender||!goal)
+        if(!name&&!age&&!weight&&!height&&!gender&&!goal)
         {
             throw new Error("Please fill all the filed !")
 
