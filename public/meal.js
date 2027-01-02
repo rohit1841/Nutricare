@@ -11,7 +11,7 @@ try{
         throw new Error("Please fill all field !")
     }
 
-        if(!isNaN(disease)){
+        if(!Number.isInteger(disease)){
             throw new Error("Do not enter number")
         }
 
